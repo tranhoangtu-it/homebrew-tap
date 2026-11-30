@@ -15,6 +15,14 @@ flowchart LR
   Spec -->|"brew install & upgrade"| Releases["GitHub Release Tarballs / Source"]
 ```
 
+## Available Formulae
+
+| Formula | Version | Description | Install |
+|---|---:|---|---|
+| [`clawleak`](https://tranhoangtu-it.github.io/clawleak/) | `1.13.0` | Secret scanner, lossless JSON/JSONL redactor & Claude `PreToolUse` guard | `brew install tranhoangtu-it/tap/clawleak` |
+| [`twokey`](https://tranhoangtu-it.github.io/twokey/) | `0.7.1` | Two-person approval proxy for destructive cloud API calls | `brew install tranhoangtu-it/tap/twokey` |
+| [`kvguard`](https://tranhoangtu-it.github.io/kvguard/) | `0.3.2` | 1-token prompt/KV cache bust detector & auto-healing proxy | `brew install tranhoangtu-it/tap/kvguard` |
+
 ## Quick Start
 
 Tap the repository:
@@ -26,8 +34,8 @@ brew tap tranhoangtu-it/tap https://github.com/tranhoangtu-it/homebrew-tap
 Install or upgrade a formula from this tap:
 
 ```bash
-brew install tranhoangtu-it/tap/<formula>
-brew upgrade tranhoangtu-it/tap/<formula>
+brew install clawleak twokey kvguard
+brew upgrade clawleak twokey kvguard
 ```
 
 ## Untap
@@ -40,6 +48,10 @@ brew untap tranhoangtu-it/tap
 
 ```text
 homebrew-tap/
+├── Formula/
+│   ├── clawleak.rb
+│   ├── kvguard.rb
+│   └── twokey.rb
 ├── LICENSE     # MIT license
 └── README.md   # Tap installation and usage documentation
 ```
