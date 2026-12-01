@@ -1,9 +1,9 @@
 class Phiguard < Formula
   desc "Zero-dependency PHI de-identification, HIPAA/VN-QD4750/JP-APPI guardrails & MCP server for FHIR R4 and HL7v2"
   homepage "https://tranhoangtu-it.github.io/phiguard/"
-  url "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.2.0/cli.cjs", using: :nounzip
-  version "0.2.0"
-  sha256 "ee7a4308d99027291aebb910490adb251745dbc21aca703fdb3aad7c0392c508"
+  url "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.3.0/cli.cjs", using: :nounzip
+  version "0.3.0"
+  sha256 "d5fc642320dd6ec930ae835ff0602b3dcc20d7e79e9b5e31bf96ffacd2f504d8"
   license "MIT"
 
   depends_on "node"
