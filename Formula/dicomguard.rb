@@ -1,9 +1,9 @@
 class Dicomguard < Formula
-  desc "Zero-dependency binary DICOM Part 10 inspector, NEMA PS3.15 de-identifier, burned-in PHI detector & MCP server"
+  desc "Zero-dependency binary DICOM/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/Aperio SVS de-identifier & 14-tool MCP server"
   homepage "https://tranhoangtu-it.github.io/dicomguard/"
-  url "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.13.0/cli.cjs", using: :nounzip
-  version "0.13.0"
-  sha256 "0af7fbff9ec15940db8a754683b98d4628b87c98e235af5d4fc9cb45579c97c5"
+  url "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.14.0/cli.cjs", using: :nounzip
+  version "0.14.0"
+  sha256 "0dfb09bb9456d588a65697dd4fece1556eb3a9d31ad1bdcdfbdc56dc2582d5b8"
   license "MIT"
 
   depends_on "node"
