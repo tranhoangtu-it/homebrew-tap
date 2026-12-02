@@ -1,9 +1,9 @@
 class Clawleak < Formula
   desc "Find, redact, and block secrets leaked into Claude Code, Cursor, Codex, Gemini CLI & MCP configs"
   homepage "https://tranhoangtu-it.github.io/clawleak/"
-  url "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.7/cli.cjs", using: :nounzip
-  version "1.28.7"
-  sha256 "e6c3c6b2caf59420c453f1ff163727a78005ec91685e59c0b33ee445028998a5"
+  url "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.8/cli.cjs", using: :nounzip
+  version "1.28.8"
+  sha256 "406bbd2b166cf12dbdd0a69fbcf132a63978219b5658c22ba814f69d286c300e"
   license "MIT"
 
   depends_on "node"
