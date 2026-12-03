@@ -1,9 +1,9 @@
 class Dicomguard < Formula
-  desc "Zero-dependency binary DICOM/DICOMDIR/BrainVision/WFDB/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/Aperio SVS de-identifier & 17-tool MCP server"
+  desc "Zero-dependency binary DICOM/DICOMDIR/BrainVision/WFDB/OME-XML/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/Aperio SVS de-identifier & 18-tool MCP server"
   homepage "https://tranhoangtu-it.github.io/dicomguard/"
-  url "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.17.0/cli.cjs", using: :nounzip
-  version "0.17.0"
-  sha256 "bd82f28d89850a1d610ff5ad09276cb9d29da0181b37e95a98d3b7f5aa3fbd0f"
+  url "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.18.0/cli.cjs", using: :nounzip
+  version "0.18.0"
+  sha256 "c0f3d9b386b900448312939c0533f1330cdab7a628397afff2799cfec53ccb56"
   license "MIT"
 
   depends_on "node"
