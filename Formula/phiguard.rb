@@ -1,9 +1,9 @@
 class Phiguard < Formula
-  desc "Zero-dependency PHI de-identification, HIPAA/VN-QD4750/JP-APPI guardrails & MCP server for FHIR R4, HL7v2, CDA, ATNA, Beacon v2, EDIFACT, MAF, mzTab, mzIdentML, BioC, i2b2, SDRF, REDCap, VCF, PED & SAM"
+  desc "Zero-dependency PHI de-identification, HIPAA/VN-QD4750/JP-APPI guardrails & MCP server for FHIR R4, HL7v2, CDA, ATNA, Beacon v2, EDIFACT, MAF, mzTab, mzIdentML, BioC, GFF3, i2b2, SDRF, REDCap, VCF, PED & SAM"
   homepage "https://tranhoangtu-it.github.io/phiguard/"
-  url "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.29.0/cli.cjs", using: :nounzip
-  version "0.29.0"
-  sha256 "bdcf3f81ca5314b900bb86915b7f2fd244e98e68d1368e3abb255fca408d0027"
+  url "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.30.0/cli.cjs", using: :nounzip
+  version "0.30.0"
+  sha256 "d74532bb610acffe04832072742d823253c74e9055657adcf7d52306e599fddb"
   license "MIT"
 
   depends_on "node"

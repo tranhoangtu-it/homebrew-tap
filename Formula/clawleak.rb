@@ -1,9 +1,9 @@
 class Clawleak < Formula
-  desc "Find, redact, and block secrets across 210 detectors in Claude Code, Cursor, Codex, Gemini CLI & MCP configs"
+  desc "Find, redact, and block secrets across 212 detectors in Claude Code, Cursor, Codex, Gemini CLI & MCP configs"
   homepage "https://tranhoangtu-it.github.io/clawleak/"
-  url "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.26/cli.cjs", using: :nounzip
-  version "1.28.26"
-  sha256 "90fb84c54235ba2292c6bc35594c2b6fe09c9dceed845d0550c9642e58d0c65a"
+  url "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.27/cli.cjs", using: :nounzip
+  version "1.28.27"
+  sha256 "fd2239de35773def89ebb711546d3c1e48060a6ed61b54087ac158efa3741266"
   license "MIT"
 
   depends_on "node"
